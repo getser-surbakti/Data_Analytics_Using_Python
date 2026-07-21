@@ -14,10 +14,11 @@ Notebook utama: `main.ipynb`.
 
 Data_Analytics_Using_Python/
 │
-├── main.ipynb              # Notebook analisis lengkap
+├── main.ipynb                 # Notebook analisis lengkap
 ├── dashboard.ipynb (opsional) # Ringkasan insight & visualisasi
-├── data/                   # Folder dataset (tidak di-push ke GitHub)
-└── README.md               # Dokumentasi project
+├── data/                      # Folder dataset (tidak di-push ke GitHub)
+└── README.md                  # Dokumentasi project
+
 
 
 ## ⚙️ Tools & Library
